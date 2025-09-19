@@ -1,0 +1,21 @@
+{
+  "name": "Brew & Bean Coffee House",
+  "short_name": "Brew & Bean Coffee House",
+  "description": "Create an engaging landing page for a local coffee shop to attract customers, showcase the coffee experience, and drive foot traffic to the physical location",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
